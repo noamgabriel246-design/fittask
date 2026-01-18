@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;700&display=swap');
+
+:root {
+  --bg-dark: #121212;
+  --card-bg: #1e1e1e;
+  --neon-green: #ccff00; /* צבע ניאון ספורטיבי */
+  --text-main: #ffffff;
+  --text-muted: #888888;
+  --danger: #ff4444;
+  --border-radius: 12px;
+  --font-family: 'Heebo', sans-serif;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-family);
+  background-color: var(--bg-dark);
+  color: var(--text-main);
+  display: flex;
+  justify-content: center;
+  min-height: 100vh;
+  direction: rtl; /* חשוב לעברית */
+}
+
+input, button {
+  font-family: inherit;
+  outline: none;
+}
+
+/* Scrollbar מעוצב */
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: var(--bg-dark); }
+::-webkit-scrollbar-thumb { background: #333; border-radius: 4px; }
